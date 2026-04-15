@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8"> <!-- sets character encoding -->
+    <meta name="viewport" content="width=device-width, initial-scale=1"> <!-- makes page responsive on mobile -->
+    <title>Assignment 3</title>
+    <link href="https://api.mapbox.com/mapbox-gl-js/v3.20.0/mapbox-gl.css" rel="stylesheet"> <!-- Mapbox styles -->
+    <link rel="stylesheet" href="styles.css"> <!-- our custom styles -->
+    <script src="https://api.mapbox.com/mapbox-gl-js/v3.20.0/mapbox-gl.js"></script> <!-- Mapbox library -->
+</head>
+
+<body>
+    <!-- the map renders inside this div, it fills the full screen -->
+    <div id="map-container"></div>
+
+    <!-- title bar floats over the top of the map -->
+    <div id="title-bar">
+        <h1 id="map-title">Ice Cream and Frozen Yogurt Shops in Manhattan</h1>
+    </div>
+
+    <!-- legend card in the bottom-right corner -->
+    <div id="legend">
+        <div class="legend-item">
+            <span class="legend-dot" id="dot-icecream"></span> <!-- pink dot -->
+            Ice Cream
+        </div>
+        <div class="legend-item">
+            <span class="legend-dot" id="dot-froyo"></span> <!-- purple dot -->
+            Frozen Yogurt
+        </div>
+    </div>
+
+    <!-- load our map script last so the page elements exist before the script runs -->
+    <script src="script.js"></script>
+</body>
+
+</html>
